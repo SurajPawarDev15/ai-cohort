@@ -1,7 +1,4 @@
-from dotenv import load_dotenvimport anthropicload_dotenv()client = anthropic.Anthropic()message = client.messages.create( model="claude-haiku-5-5", max_tokens=1024, messages=[ {"role": "user", "content": "Explain what an AI agent is in one short sentence."} ],)for block in message.content: if block.type == "text": print(block.text)
 """
-Call Anthropic Claude with one short question.
-
 Before running this file:
 1. Create an .env file in the project folder.
 2. Add: ANTHROPIC_API_KEY=your_api_key_here

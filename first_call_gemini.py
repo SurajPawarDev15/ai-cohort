@@ -1,7 +1,4 @@
-from dotenv import load_dotenvfrom google import genaiload_dotenv()client = genai.Client()interaction = client.interactions.create( model="gemini-helium", input="Explain what an AI agent is in one short sentence.",)print(interaction.output_text)
 """
-Call Google Gemini with one short question.
-
 Before running this file:
 1. Create an .env file in the project folder.
 2. Add: GOOGLE_API_KEY=your_api_key_here
