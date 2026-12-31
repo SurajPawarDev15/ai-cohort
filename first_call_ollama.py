@@ -17,7 +17,6 @@ def ask_ollama(prompt):
     )
     return response["message"]["content"]
 
-
 def main():
     prompt = "Explain Generative AI with a real-world example."
     print("\nConnecting to local Ollama model...\n")
